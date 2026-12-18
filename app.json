@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Патриархат",
+    "slug": "patriarch-arcade",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/crown.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/crown-layer.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#120e29"
+    },
+    "android": {
+      "package": "dev.arcade.patriarch",
+      "versionCode": 1,
+      "blockedPermissions": [
+        "android.permission.INTERNET",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/crown-layer.png",
+        "backgroundColor": "#23184c"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/crown.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "recordAudioAndroid": false,
+          "microphonePermission": false
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
